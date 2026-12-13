@@ -3,8 +3,8 @@
 ## Suite home page
 
 - `index.html` is now the AM Analysis Suite landing page. It groups planned tools under **Materials & Metallurgy** (Grain Size Analysis, Phase Detection, Porosity Quantification) and **Electronics** (SolderScope and a future-tools placeholder).
-- Header has the rounded AM Analysis Suite logo on the left and a dropdown menu on the right. The left-side text wordmark was removed. The menu links to the subject sections and tool entries.
-- The main page styling follows SolderScope: same centered content width, top bar proportions, light gray background, navy accent, and Arial/Consolas typography. Section headings use 22 px Consolas styling; Materials subtitle is “Microstructure and materials characterization”; Electronics subtitle is “Electronics and PCB component evaluation.”
+- Header has the rounded AM Analysis Suite logo on the left and a dropdown menu on the right. The left-side text wordmark was removed. The menu links to the subject sections and tool entries. The logo is 135 × 79 px with 12 px rounded corners and vertical breathing room in a 100 px header.
+- The main page styling follows SolderScope: same centered content width, light gray background, navy accent, and Arial/Consolas typography. SolderScope's subpage header uses the same logo dimensions, rounding, and 100 px height. Section headings use 22 px Consolas styling; Materials subtitle is “Microstructure and materials characterization”; Electronics subtitle is “Electronics and PCB component evaluation.”
 - `suite.css` contains landing-page styles.
 
 ## SolderScope

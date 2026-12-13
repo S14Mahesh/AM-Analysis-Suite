@@ -8,7 +8,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 15px Arial, sans-serif; }
-.topbar { height: 84px; padding: 0; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.topbar { height: 100px; padding: 0; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
 .suite-menu { position: relative; }
 .suite-menu summary { display: flex; align-items: center; gap: 8px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 7px; background: #fff; color: var(--navy); cursor: pointer; list-style: none; font: 500 16px Consolas, monospace; letter-spacing: .11em; }
 .suite-menu summary::-webkit-details-marker { display: none; }
