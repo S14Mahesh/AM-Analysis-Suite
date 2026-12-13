@@ -1,8 +1,14 @@
 # AM Analysis Suite
 
-Open `index.html` for the suite home page. Select **SolderScope** to open the existing solder cross-section analysis app. The other analysis cards are placeholders for future independent tools.
+Open `index.html` for the suite home page. Select **SolderScope** for solder cross-section review or **Grain Size Analysis** for ASTM E112 intercept measurements.
 
 The SolderScope app is preserved in `solder-scope.html`; its analysis code and behavior remain in `app.js`, `initial-model.js`, and `styles.css`.
+
+## Grain Size Analysis
+
+Open `grain-size.html`, add metallographic images, and calibrate each image from its embedded scale bar: enter the known bar length in µm, choose **Calibrate from image**, then click the bar's two endpoints. The app calculates µm/pixel for that image. Select the number of parallel test lines per direction; the app detects candidate grain-boundary intersections along the horizontal and vertical lines and marks them on the image. Review the marks, remove false hits, add missed hits by clicking on a test line, and set the selected hit weight. Tangencies count once, triple junctions count as 1.5, and endpoints exactly touching a boundary count as 0.5. Results include calibration, total test-line length, intersections per mm, mean lineal intercept, and ASTM grain size number. **Save report (PDF)** exports the original and annotated images with calibration, corrected counts, and calculation details.
+
+The calculation uses the ASTM E112 intercept relationship `G = 6.643856 log10(P_L) - 3.288`, where `P_L` is boundary intersections per mm; mean intercept is `1/P_L`. The reviewer supplies the intersection counts and image calibration. Choose representative fields and orientations and review current ASTM E112 requirements for sampling, weighting, and reporting; the tool does not establish conformance.
 
 ## SolderScope
 
