@@ -5,12 +5,14 @@
 - `index.html` is now the AM Analysis Suite landing page. It groups tools under **Materials & Metallurgy** (Grain Size Analysis, Phase Detection, Porosity Quantification, Inclusion Rating) and **Electronics** (SolderScope and a future-tools placeholder).
 - Header has the rounded AM Analysis Suite logo on the left and a dropdown menu on the right. The left-side text wordmark was removed. The menu links to the subject sections and tool entries. The logo is 135 × 79 px with 12 px rounded corners and vertical breathing room in a 100 px header. The header stays sticky during scrolling.
 - The SolderScope card description is “Screen cross-section images of the solder for voids and crack-like features.” Inclusion Rating is a planned Materials & Metallurgy card.
+- Main-page tool-card headings use uppercase, spaced Consolas styling. The main “AM Analysis Suite” heading is back to its original Arial title-case styling.
 - The main page styling follows SolderScope: same centered content width, light gray background, navy accent, and Arial/Consolas typography. SolderScope's subpage header uses the same logo dimensions, rounding, and 100 px height. Section headings use 22 px Consolas styling; Materials subtitle is “Microstructure and materials characterization”; Electronics subtitle is “Electronics and PCB component evaluation.”
 - `suite.css` contains landing-page styles.
 
 ## SolderScope
 
 - Existing solder analyzer is preserved at `solder-scope.html`; its `app.js`, `initial-model.js`, and `styles.css` workflow remains unchanged. The suite landing page opens it from the SolderScope card/menu.
+- The AM Analysis Suite logo on the SolderScope page links to `index.html`.
 - Frontend-only; processing runs locally in the browser, without login, server, or database.
 - Supports one or more cross-section images, including folder selection. Corrections can be made with **Guide this image** click-to-outline for solder, voids, and cracks.
 - **Save data** exports a side-by-side original/segmented/findings PNG at 300 DPI plus JSON. For one image, files download separately; for multiple images, a ZIP contains comparison PNGs and JSON. The JSON embeds source images for future model updates.
